@@ -4,8 +4,8 @@
 class RexCrew < Formula
   desc "Run a crew of coding agents in one Rex tab per project"
   homepage "https://github.com/Ashon/rex-crew"
-  url "https://github.com/Ashon/rex-crew/archive/refs/tags/v0.4.3.tar.gz"
-  sha256 "2baf8dfe87fdce74e2786c7cd49dec12c554faa96594ff0e64cc5f4e059f325a"
+  url "https://github.com/Ashon/rex-crew/archive/refs/tags/v0.4.4.tar.gz"
+  sha256 "a30ecef03f2208c3b8ef4a1911f848428ab71b739919ff65aea97a77a5321e68"
   license "MIT"
 
   # Nothing to build and no dependencies: bin/rex-crew is a single Python 3.8+ script that uses
