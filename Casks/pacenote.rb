@@ -3,17 +3,17 @@
 # release (version and sha256 filled in), so edit it here, never in the tap.
 # The app bundles the bot, the sandbox jobs and Electron's Node, so it needs no formula.
 cask "pacenote" do
-  version "0.7.2"
-  sha256 "6a786ddb5bc1675a411756f41a8a4e3407b84338b8ef3ca266d55ff7062a7dcf"
+  version "0.7.3"
+  sha256 "ab7caa8679da79cff391647d137963890e0957d2170c65935bf02dbe3c3752d4"
 
   url "https://github.com/Ashon/pacenote/releases/download/v#{version}/Pacenote-v#{version}-macos-arm64.app.zip"
   name "Pacenote"
   desc "Gathers what is asked of you into one list, with your own Claude Code or Codex"
   homepage "https://pacenote.dev/"
 
-  # Apple silicon only; Electron 38 and later need macOS 12.
+  # Apple silicon only; Electron 44 and later need macOS 13.
   depends_on arch: :arm64
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Pacenote.app"
 
