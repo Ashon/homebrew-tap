@@ -4,12 +4,12 @@
 class RexCrew < Formula
   desc "Run a crew of coding agents in one Rex tab per project"
   homepage "https://github.com/Ashon/rex-crew"
-  url "https://github.com/Ashon/rex-crew/archive/refs/tags/v0.4.2.tar.gz"
-  sha256 "09ca9abf945b5879d9740fd9d1200a66d0115d0bcf8ba0dd16f5486f5c2ef448"
+  url "https://github.com/Ashon/rex-crew/archive/refs/tags/v0.4.3.tar.gz"
+  sha256 "2baf8dfe87fdce74e2786c7cd49dec12c554faa96594ff0e64cc5f4e059f325a"
   license "MIT"
 
   # Nothing to build and no dependencies: bin/rex-crew is a single Python 3.8+ script that uses
-  # only the standard library, run by macOS's python3.
+  # only the standard library; its launcher runs python3 from PATH.
 
   def install
     bin.install "bin/rex-crew"
