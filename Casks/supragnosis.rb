@@ -5,8 +5,8 @@
 # The shell attaches to (or spawns) the daemon from the supragnosis-server formula found on
 # PATH, so the app bundle carries no sidecar binary.
 cask "supragnosis" do
-  version "0.12.0"
-  sha256 "7554bf443ff9819e19991abffee759ee04d795ee66cff6f725329f453a564b9c"
+  version "0.13.0"
+  sha256 "fef62ed12f22bca131be4761d871ddb1757f82b4e6577c8fb71aa2b76f8cae49"
 
   url "https://github.com/Ashon/supragnosis/releases/download/v#{version}/Supragnosis-v#{version}-macos-arm64.app.zip"
   name "Supragnosis"

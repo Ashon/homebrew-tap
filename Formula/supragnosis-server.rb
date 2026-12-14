@@ -7,16 +7,16 @@
 class SupragnosisServer < Formula
   desc "Embedded MCP server that grows an ontology from working knowledge"
   homepage "https://supragnosis.dev/"
-  version "0.12.0"
+  version "0.13.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   # Bottles, rendered here by update-tap.sh from the ones the release built (deploy/homebrew/README.md).
   # This formula only copies a prebuilt binary, but without a bottle Homebrew treats any formula as a
   # source build and refuses to install it without an up-to-date Xcode or Command Line Tools.
   bottle do
-    root_url "https://github.com/Ashon/supragnosis/releases/download/v0.12.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "2358ec1e94ca05709cfb5581806caf9e7605355f368c5563bf4c2b09ef94df12"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "2737e94c06f860e044f09fd0fadbf86c8d018920a9307605d4dd76ceaf6114dc"
+    root_url "https://github.com/Ashon/supragnosis/releases/download/v0.13.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "5d9793014b607afbba9c68a285bf1e07fbb6d3e04ab44f399a4679003f961353"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "ee2387529b6715f012e804e82102b7df12261757ad77c111224545f896d28d31"
   end
 
   # Dev channel: `brew install --HEAD supragnosis-server` builds current main from source
@@ -36,18 +36,18 @@ class SupragnosisServer < Formula
     depends_on arch: :arm64
     on_arm do
       url "https://github.com/Ashon/supragnosis/releases/download/v#{version}/supragnosis-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "5a90851c848ea00b0463902fad2062db3fc5e032cefb0b4a186ccd1daf24cc22"
+      sha256 "83894944032a3ddec696d6f1374b21943698dabef5d97d05cfae8a91cceb2c3b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Ashon/supragnosis/releases/download/v#{version}/supragnosis-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f03da55c17d31d8d743c14037cbcbcacf561925dc921c9b067aa3473b3fa3ea5"
+      sha256 "574d794c522a8f7296ae0f10d013be35bbf4640514164184c99a838084a6d396"
     end
     on_intel do
       url "https://github.com/Ashon/supragnosis/releases/download/v#{version}/supragnosis-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "624bfd51f954b16e03f8abb354e086959b4f370f392a7e0caf994143d8caf199"
+      sha256 "7c03039e4ebafc2dff58dc464b3045e48818220fccca03398f6181dd9bc63996"
     end
   end
 
