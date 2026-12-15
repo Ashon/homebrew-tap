@@ -3,8 +3,8 @@
 # release (version and sha256 filled in), so edit it here, never in the tap.
 # The app bundles the bot, the sandbox jobs and Electron's Node, so it needs no formula.
 cask "pacenote" do
-  version "0.7.9"
-  sha256 "6b5d3e61812e9104496eb1510f68d36e3b67c2264afe58d7e6e359340263a415"
+  version "0.7.10"
+  sha256 "18036e43b6e6a9839a0feb7ed3e8293a61c054e1cb9c99beab5ba09218674892"
 
   url "https://github.com/Ashon/pacenote/releases/download/v#{version}/Pacenote-v#{version}-macos-arm64.app.zip"
   name "Pacenote"
