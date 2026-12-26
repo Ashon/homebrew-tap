@@ -4,8 +4,8 @@
 class RexCrew < Formula
   desc "Run a crew of coding agents in one Rex tab per project"
   homepage "https://github.com/Ashon/rex-crew"
-  url "https://github.com/Ashon/rex-crew/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "f7700921d08c827f383bca9bda4dbf16dbb3beae17a87190c2d9207ca0db72a0"
+  url "https://github.com/Ashon/rex-crew/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "a07f8fedac267be375058e59cdf4b4ccf3e3f442a8bc36dfc9e715c931e6cf6d"
   license "MIT"
 
   # bin/rex-crew is the stub: it runs every command with libexec/rex-crew-native, built here from
