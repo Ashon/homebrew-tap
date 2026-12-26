@@ -4,8 +4,8 @@
 class RexCrew < Formula
   desc "Run a crew of coding agents in one Rex tab per project"
   homepage "https://github.com/Ashon/rex-crew"
-  url "https://github.com/Ashon/rex-crew/archive/refs/tags/v0.9.1.tar.gz"
-  sha256 "948d6e59c43e4cb05bf0c03c53e17cb9cf37db0889619c82fd9f29a479911b66"
+  url "https://github.com/Ashon/rex-crew/archive/refs/tags/v0.10.0.tar.gz"
+  sha256 "9bec244ba62acffaeb61a14cabe081a0fd8cfba71c415be4dc8533ee5a28d663"
   license "MIT"
 
   # bin/rex-crew is the native build itself, built here from the tag's rust/ (docs/design/rust-port.md
